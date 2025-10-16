@@ -1,5 +1,10 @@
 # Common
 .idea/
+*.env
+*.env*
+
+# Local .terragrunt directories
+.terragrunt-cache/
 
 # Local .terraform directories
 .terraform/
