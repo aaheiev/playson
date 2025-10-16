@@ -1,0 +1,8 @@
+---
+services:
+  httpbin:
+    platform: linux/amd64
+    image:    kennethreitz/httpbin:latest
+    restart:  unless-stopped
+    ports:
+      - 8080:80
