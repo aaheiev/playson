@@ -2,6 +2,9 @@
 .idea/
 *.env
 *.env*
+.tmp/
+.data/
+.secrets/
 
 # Local .terragrunt directories
 .terragrunt-cache/

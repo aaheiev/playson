@@ -1,7 +1,7 @@
 # Playson 
 > Technical Interview - Take Home
 
-### Please see the details below:
+## Please see the details below:
 Create a Kubernetes deployment using the public Docker image kennethreitz/httpbin. 
 Ensure the deployment is evenly distributed across the cluster. 
 Follow Kubernetes, container, and security best practices. 
