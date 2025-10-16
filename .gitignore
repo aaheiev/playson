@@ -5,6 +5,7 @@
 .tmp/
 .data/
 .secrets/
+.DS_Store
 
 # Local .terragrunt directories
 .terragrunt-cache/
